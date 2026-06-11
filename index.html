@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bestias Australes — RPG de captura de criaturas</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-header">
+      <h1>Bestias Australes</h1>
+      <p class="tagline">Explora el sur, captura criaturas del bosque valdiviano</p>
+    </header>
+
+    <div class="screen-frame">
+      <canvas id="game" width="480" height="360" aria-label="Pantalla del juego"></canvas>
+    </div>
+
+    <section class="controls-help" aria-label="Controles">
+      <div class="key-group">
+        <span class="key">↑↓←→</span><span>moverse</span>
+      </div>
+      <div class="key-group">
+        <span class="key">Z</span><span>confirmar / interactuar</span>
+      </div>
+      <div class="key-group">
+        <span class="key">X</span><span>cancelar / volver</span>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

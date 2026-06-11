@@ -1,0 +1,87 @@
+/* Bestias Australes — estilos de la interfaz */
+
+:root {
+  --bg-deep: #10221b;
+  --bg-panel: #1b3a2d;
+  --accent-copper: #d97f4a;
+  --accent-moss: #7fae6a;
+  --text-main: #eef3e6;
+  --text-dim: #9fb6a3;
+  --frame: #3c5c48;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background:
+    radial-gradient(ellipse at 50% -10%, #1d3d2e 0%, var(--bg-deep) 65%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Courier New", monospace;
+  color: var(--text-main);
+}
+
+.game-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 16px;
+}
+
+.game-header { text-align: center; }
+
+.game-header h1 {
+  font-size: 1.9rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-copper);
+  text-shadow: 0 2px 0 #00000055;
+}
+
+.tagline {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.screen-frame {
+  padding: 10px;
+  background: var(--bg-panel);
+  border: 3px solid var(--frame);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px #00000066, inset 0 0 0 2px #00000033;
+}
+
+canvas {
+  display: block;
+  image-rendering: pixelated;
+  background: #000;
+  border-radius: 4px;
+  width: min(90vw, 640px);
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+
+.controls-help {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+  color: var(--text-dim);
+  font-size: 0.8rem;
+}
+
+.key-group { display: flex; align-items: center; gap: 6px; }
+
+.key {
+  background: var(--bg-panel);
+  border: 1px solid var(--frame);
+  border-bottom-width: 3px;
+  border-radius: 5px;
+  padding: 2px 8px;
+  color: var(--accent-moss);
+  font-weight: bold;
+}
